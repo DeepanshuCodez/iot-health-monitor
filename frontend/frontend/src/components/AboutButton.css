@@ -1,0 +1,21 @@
+.about-button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.about-button:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+}
+
+/* Remove the navbar specific styles since we're using absolute positioning */
+.navbar .about-button {
+  margin-left: 0;
+} 
